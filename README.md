@@ -12,7 +12,11 @@ OpenCode already ships `webfetch`, so its adapter registers only search and OCR.
 
 ## Install
 
-Not published to npm (`"private": true`). Clone it and point both hosts at the checkout.
+Not published to npm (`"private": true`). Clone it and point both hosts at the checkout:
+
+```bash
+git clone https://github.com/sasonwong/deepseek-tools
+```
 
 **pi** — the package declares `pi.extensions`, so pi needs only the path:
 
