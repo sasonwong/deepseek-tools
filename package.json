@@ -1,0 +1,27 @@
+{
+  "name": "deepseek-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeepSeek web search, fetch and OCR tools for pi and OpenCode",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/opencode.js",
+    "./pi": "./src/pi.js",
+    "./core": "./src/core.js"
+  },
+  "main": "./src/opencode.js",
+  "pi": {
+    "extensions": [
+      "./src/pi.js"
+    ]
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
